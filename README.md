@@ -15,14 +15,14 @@ Users should be able to:
 
 ## 📸 Screenshot
 
-!([Project Screenshot](image.png))
+!([Project Screenshot](image-1.png))
 
 ---
 
 ## Links
 
-* Solution URL: *Add your GitHub repository link here*
-* Live Site URL: *Add your deployed project link here*
+* Solution URL: https://github.com/Imoleayo-0/Social-Links-Profile
+* Live Site URL: https://social-links-profile-pi-navy.vercel.app/
 
 ---
 
